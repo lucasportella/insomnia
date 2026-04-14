@@ -52,6 +52,7 @@ export type KeyboardShortcut =
   | 'request_showDelete'
   | 'request_showCreateFolder'
   | 'request_showDuplicate'
+  | 'request_rename'
   | 'request_togglePin'
   | 'environment_showVariableSourceAndValue'
   | 'beautifyRequestBody'

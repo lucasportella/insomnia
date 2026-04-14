@@ -31,6 +31,7 @@ export const keyboardShortcutDescriptions: Record<KeyboardShortcut, string> = {
   request_showDelete: 'Delete Request',
   request_showCreateFolder: 'Create Folder',
   request_showDuplicate: 'Duplicate Request',
+  request_rename: 'Rename Request',
   request_togglePin: 'Pin/Unpin Request',
   environment_showVariableSourceAndValue: 'Show variable source and value',
   beautifyRequestBody: 'Beautify Active Code Editors',
@@ -151,6 +152,10 @@ const defaultRegistry: HotKeyRegistry = {
   request_showDuplicate: {
     macKeys: [{ meta: true, keyCode: keyboardKeys.d.keyCode }],
     winLinuxKeys: [{ ctrl: true, keyCode: keyboardKeys.d.keyCode }],
+  },
+  request_rename: {
+    macKeys: [{ keyCode: keyboardKeys.f2.keyCode }],
+    winLinuxKeys: [{ keyCode: keyboardKeys.f2.keyCode }],
   },
   request_togglePin: {
     macKeys: [{ shift: true, meta: true, keyCode: keyboardKeys.p.keyCode }],

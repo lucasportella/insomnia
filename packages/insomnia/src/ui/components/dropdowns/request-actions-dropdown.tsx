@@ -283,6 +283,7 @@ export const RequestActionsDropdown = ({
             onRename();
           },
           icon: 'edit',
+          hint: hotKeyRegistry.request_rename,
         },
         {
           id: 'Delete',
